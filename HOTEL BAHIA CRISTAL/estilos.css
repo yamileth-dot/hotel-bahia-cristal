@@ -1,0 +1,491 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+:root {
+    --color-1: #EAF6FF;
+    --color-2: #BFE3FA;
+    --color-3: #7FC4F2;
+    --color-4: #2563EB;
+    --azul-oscuro: #0F172A;
+    --blanco: #ffffff;
+    --gris-fondo: #f8fafc;
+    --dorado: #D4AF37;
+    --dorado-suave: rgba(212, 175, 55, 0.3);
+    --sombra: rgba(15, 23, 42, 0.08);
+    --sombra-fuerte: rgba(15, 23, 42, 0.25);
+}
+
+/* --- FONDO GENERAL PARA TODAS LAS PÁGINAS --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.55)), 
+                      url(https://travelzap.com/tz/wp-content/uploads/2019/05/Panama-Jack1376x1032.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* --- ENCABEZADO Y NAVEGACIÓN --- */
+header {
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--dorado-suave);
+    color: var(--blanco);
+    padding: 14px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.hotel-logo {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: var(--color-1);
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    color: var(--blanco);
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+/* Homogeneización para Iniciar Sesión / Acceso Clientes */
+.nav-login {
+    color: #ff9999 !important;
+}
+
+/* --- LOGO EN CSS PURO --- */
+.logo-circulo-deLuxe {
+    width: 50px;
+    height: 50px;
+    background-color: var(--blanco);
+    border: 2px solid var(--dorado);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.estrella-dorada {
+    color: var(--dorado);
+    font-size: 0.6rem;
+    line-height: 1;
+    margin-top: -2px;
+}
+
+.letras-logo {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+}
+
+.letra-b {
+    color: var(--azul-oscuro);
+    font-family: 'Times New Roman', serif;
+    font-size: 1.15rem;
+    font-weight: bold;
+}
+
+.letra-c {
+    color: var(--dorado);
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+    font-style: italic;
+    margin-left: -1px;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 14px;
+}
+
+.nombre-hotel-top {
+    color: var(--blanco);
+    font-family: 'Times New Roman', 'Georgia', serif;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 1px solid var(--dorado);
+    padding-bottom: 2px;
+}
+
+.sub-hotel-bottom {
+    color: var(--dorado);
+    font-size: 0.55rem;
+    letter-spacing: 3px;
+    margin-top: 3px;
+    font-weight: 600;
+}
+
+/* --- ESTRUCTURA GENERAL Y CONTENEDORES LÍMPIOS DE STYLES INLINE --- */
+main {
+    flex: 3;
+    min-width: 300px;
+}
+
+.contenedor-principal {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.contenedor-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    max-width: 1140px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    margin-bottom: 24px;
+}
+
+section h1, section h2 {
+    font-family: 'Times New Roman', 'Georgia', serif;
+    color: var(--azul-oscuro);
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.titulo-seccion {
+    margin-bottom: 10px;
+}
+
+.descripcion-seccion {
+    margin-bottom: 30px;
+    color: #555555;
+}
+
+article {
+    background-color: rgba(234, 246, 255, 0.6);
+    padding: 20px;
+    border-left: 3px solid var(--dorado);
+    margin-top: 18px;
+    border-radius: 8px;
+}
+
+/* --- BANNER Y ACCESO LOGIN --- */
+.banner-inicio {
+    width: 100%;
+    height: 260px;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.5)),
+                      url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/bb/9d/d3/hyatt-ziva-rose-hall.jpg?w=1400&h=800&s=1);
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    border: 1px solid var(--dorado-suave);
+    margin-bottom: 24px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.hero-login {
+    min-height: 82vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card, .tarjeta-login {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--dorado-suave);
+    padding: 40px 32px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    max-width: 400px;
+    width: 100%;
+}
+
+/* --- FORMULARIOS (LOGIN, CONTACTO Y RESERVAS) --- */
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.campos {
+    margin-bottom: 20px;
+}
+
+.campos-dobles {
+    display: flex;
+    gap: 15px;
+}
+
+.campos-dobles .campos {
+    flex: 1;
+}
+
+.campo-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--azul-oscuro);
+    text-transform: uppercase;
+}
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"], 
+input[type="date"], 
+input[type="number"], 
+select, 
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--dorado);
+    background-color: var(--blanco);
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.15);
+}
+
+.boton-enviar, .login-card button {
+    background: linear-gradient(135deg, var(--azul-oscuro), #1e293b);
+    border: 1px solid var(--dorado-suave);
+    color: var(--blanco);
+    padding: 14px;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.boton-enviar:hover, .login-card button:hover {
+    background: linear-gradient(135deg, #1e293b, var(--azul-oscuro));
+    border-color: var(--dorado);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* --- TARJETAS DE MUESTRA (HABITACIONES / SERVICIOS / DESTINOS) --- */
+.contenedor-servicios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.tarjeta-visual {
+    flex: 1 1 calc(50% - 24px);
+    max-width: calc(50% - 12px);
+    background: var(--blanco);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tarjeta-visual:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.25);
+    border-color: var(--dorado);
+}
+
+.tarjeta-imagen img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.tarjeta-texto, .tarjeta-textos {
+    padding: 22px;
+}
+
+.tarjeta-textos-padding {
+    padding: 15px;
+}
+
+.texto-descripcion {
+    margin-bottom: 10px;
+}
+
+.precio-destacado {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.tarjeta-texto h3, .tarjeta-textos h3 {
+    font-family: 'Times New Roman', 'Georgia', serif;
+    color: var(--azul-oscuro);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.boton-reservar, .tarjeta-texto a, .tarjeta-textos a {
+    display: block;
+    text-align: center;
+    background: linear-gradient(135deg, var(--azul-oscuro), #1e293b);
+    color: var(--blanco) !important;
+    border: 1px solid var(--dorado-suave);
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.boton-reservar:hover, .tarjeta-texto a:hover, .tarjeta-textos a:hover {
+    background: linear-gradient(135deg, #1e293b, var(--azul-oscuro));
+    border-color: var(--dorado);
+    color: var(--dorado) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* --- SECCIÓN CONTACTO Y SIDEBAR ASIDE --- */
+.seccion-contacto {
+    flex: 2;
+    min-width: 320px;
+}
+
+.subtitulo-contacto, .subtitulo-card {
+    margin-bottom: 25px;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+aside {
+    flex: 1;
+    min-width: 270px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border-top: 4px solid var(--dorado);
+    height: fit-content;
+}
+
+.info-hotel h3 {
+    font-family: 'Times New Roman', 'Georgia', serif;
+    color: var(--azul-oscuro);
+    margin-bottom: 15px;
+}
+
+.info-hotel .bloque-contacto {
+    margin-top: 15px;
+}
+
+.info-hotel strong {
+    color: var(--azul-oscuro);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+.info-hotel p {
+    color: #475569;
+    font-size: 0.9rem;
+}
+
+/* --- ANIMACIONES Y PIE DE PÁGINA --- */
+@keyframes fadeInup {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animar-entrada {
+    animation: fadeInup 0.8s ease-out both;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--dorado-suave);
+    color: var(--color-1);
+    margin-top: 50px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.footer-espaciado {
+    margin-top: 40px;
+}
+
+/* --- RESPONSIVE / ADAPTABILIDAD --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+
+    .tarjeta-visual {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .campos-dobles {
+        flex-direction: column;
+        gap: 0;
+    }
+}

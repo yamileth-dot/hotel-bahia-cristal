@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Bahía Cristal - Mis Reservas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="hotel-logo">
+            <div class="logo-circulo-deLuxe">
+                <span class="estrella-dorada">✦</span>
+                <div class="letras-logo">
+                    <span class="letra-b">B</span>
+                    <span class="letra-c">C</span>
+                </div>
+            </div>
+            <div class="texto-logo">
+                <span class="nombre-hotel-top">BAHÍA CRISTAL</span>
+                <span class="sub-hotel-bottom">HOTEL & RESORT</span>
+            </div>
+        </div>
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="destinos.html">Destinos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="contactos.html">Contacto</a>
+            <a href="index.html" class="nav-login">Iniciar Sesión</a>
+             <a href="reservaciones.html">Reservaciones</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <section>
+            <h2>Detalles de mi Reserva</h2>
+
+            <article>
+                <p><b>Cliente:</b> <span id="txt-nombre"></span></p>
+                <p><b>Habitación:</b> <span id="txt-habitacion"></span></p>
+                <p><b>Entrada:</b> <span id="txt-llegada"></span></p>
+                <p><b>Salida:</b> <span id="txt-salida"></span></p>
+                <p><b>Total a pagar:</b> <span id="txt-total" class="precio-destacado"></span></p>
+            </article>
+
+            <a href="inicio.html" class="boton-reservar">Regresar al Inicio</a>
+        </section>
+    </main>
+
+    <script>
+        // Obtener datos de la URL
+        const params = new URLSearchParams(window.location.search);
+        
+        const nom = params.get('nombre');
+        const hab = params.get('tipo-habitacion');
+        const f1 = params.get('fecha-llegada');
+        const f2 = params.get('fecha-salida');
+
+        // Calcular días
+        const inicio = new Date(f1);
+        const fin = new Date(f2);
+        const dias = (fin - inicio) / (1000 * 60 * 60 * 24);
+
+        // Sacar precio
+        let precio = 180;
+        if (hab.includes('Ejecutiva')) {
+            precio = 260;
+        } 
+        if (hab.includes('Penthouse')) {
+            precio = 420;
+        }
+
+        // Mostrar en pantalla
+        document.getElementById('txt-nombre').textContent = nom;
+        document.getElementById('txt-habitacion').textContent = hab;
+        document.getElementById('txt-llegada').textContent = f1;
+        document.getElementById('txt-salida').textContent = f2;
+        document.getElementById('txt-total').textContent = '$' + (dias * precio) + ' USD';
+    </script>
+</body>
+</html>

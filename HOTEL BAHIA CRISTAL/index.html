@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Bahía Cristal - Acceso Clientes</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="hotel-logo">
+            <div class="logo-circulo-deLuxe">
+                <span class="estrella-dorada">✦</span>
+                <div class="letras-logo">
+                    <span class="letra-b">B</span>
+                    <span class="letra-c">C</span>
+                </div>
+            </div>
+            <div class="texto-logo">
+                <span class="nombre-hotel-top">BAHÍA CRISTAL</span>
+                <span class="sub-hotel-bottom">HOTEL & RESORT</span>
+            </div>
+        </div>
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="destinos.html">Destinos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="contactos.html">Contacto</a>
+            <a href="index.html" class="nav-login">Acceso Clientes</a>
+            <a href="reservaciones.html">Reservaciones</a>
+        </nav>
+    </header>
+
+    <main class="hero-login">
+        <section class="tarjeta-login animar-entrada">
+            <h2>Acceso Clientes</h2>
+            <p class="subtitulo-card">Por favor, ingresa tus datos para gestionar tu reserva.</p>
+            
+            <form action="inicio.html" method="GET">
+                <fieldset>
+                    <div class="campos">
+                        <label for="usuario" class="campo-label">Usuario o Correo</label>
+                        <input type="text" id="usuario" name="usuario" placeholder="Ingresa tu usuario" required>
+                    </div>
+
+                    <div class="campos">
+                        <label for="password" class="campo-label">Contraseña</label>
+                        <input type="password" id="password" name="password" placeholder="Ingresa tu contraseña" required>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">Iniciar Sesión</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hotel Bahía Cristal. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
